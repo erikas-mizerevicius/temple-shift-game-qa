@@ -2,19 +2,31 @@
 
 ## Session details
 
-- **Date:** YYYY-MM-DD
+- **Date:** 2026-12-26
 - **Tester:** Erikas Mizerevičius
-- **Operating system:** To be recorded
-- **Browser/version:** To be recorded
-- **Resolution:** To be recorded
-- **Input device:** To be recorded
-- **Build under test:** Public itch.io build / local Unity build (specify)
+- **Operating system:** Windows 11 64-bit
+- **Browser/version:** Opera GX (142.0.6098.52)
+- **Resolution:** 1920 × 1080
+- **Input device:** Keyboard + Mouse
+- **Build under test:** Public itch.io HTML5 build
 
 ## Summary
 
+
+## Executed Test Cases
+
+| Test ID | Test Name | Status |
+|---|---|---|
+| TS-001 | Game Launch | PASS |
+| TS-002 | Start a New Game | PASS |
+| TS-003 | Player Movement | PASS |
+| TS-004 | Diagonal Movement | PASS |
+| TS-005 | Collect a Collectible | PASS |
+| TS-006 | Check Collectible Counter | PASS |
+
 | Status | Count |
 |---|---:|
-| Passed | 0 |
+| Passed | 6 |
 | Failed | 0 |
 | Blocked | 0 |
 | Not Run | 18 |
