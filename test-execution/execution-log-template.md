@@ -1,3 +1,4 @@
+
 # Test Execution Log — Temple Shift
 
 ## Session details
@@ -5,38 +6,42 @@
 - **Date:** 2026-12-26
 - **Tester:** Erikas Mizerevičius
 - **Operating system:** Windows 11 64-bit
-- **Browser/version:** Opera GX (142.0.6098.52)
-- **Resolution:** 1920 × 1080
+- **Browser/version:** Opera GX 142.0.6098.52
+- **Chromium version:** 159.0.8154.59
+- **Display resolution:** 3440 × 1440
+- **Browser/game window:** Windowed, approximately 1920 × 1080
 - **Input device:** Keyboard + Mouse
 - **Build under test:** Public itch.io HTML5 build
 
 ## Summary
-
-
-## Executed Test Cases
-
-| Test ID | Test Name | Status |
-|---|---|---|
-| TS-001 | Game Launch | PASS |
-| TS-002 | Start a New Game | PASS |
-| TS-003 | Player Movement | PASS |
-| TS-004 | Diagonal Movement | PASS |
-| TS-005 | Collect a Collectible | PASS |
-| TS-006 | Check Collectible Counter | PASS |
 
 | Status | Count |
 |---|---:|
 | Passed | 6 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 18 |
+| Not Run | 12 |
+| **Total** | **18** |
 
-Update the counts only after executing the test cases.
+## Executed Test Cases
+
+| Test ID | Test Name | Status |
+|---|---|---|
+| TS-001 | Launch the game | PASS |
+| TS-002 | Start a new game from the menu | PASS |
+| TS-003 | Move in all four directions | PASS |
+| TS-004 | Move diagonally | PASS |
+| TS-005 | Collect a collectible | PASS |
+| TS-006 | Check collectible counter update | PASS |
 
 ## Notes
 
-Record unexpected behaviour, test limitations, differences between browser and local builds, and any observations requiring follow-up.
+The first six test cases were executed using the public itch.io HTML5 build.
+
+All six tests passed based on the observed results.
+
+Further testing will cover level progression, Normal/Nightmare state transitions, inverted controls, enemy behaviour and other gameplay mechanics.
 
 ## Defects raised
 
-List only defects reproduced and documented in `bug-reports/`.
+No defects have been reported during the first six executed test cases.
