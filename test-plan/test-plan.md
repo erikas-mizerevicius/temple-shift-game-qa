@@ -48,17 +48,21 @@ The public description refers to collectible batteries. The supplied source code
 - State-transition and progression testing.
 - Repeat a suspected issue before filing a defect where practical.
 
-## 7. Test environment — complete before execution
+
+## 7. Test environment
 
 | Item | Value |
 |---|---|
-| Test date | Not recorded |
-| Operating system | To be recorded |
-| Browser and version | To be recorded |
-| Screen resolution | To be recorded |
-| Input device | To be recorded |
-| Public build/version | To be recorded if shown |
-| Source project version (if tested locally) | Unity 2022.3.2f1 |
+| Test date | 2026-12-26 |
+| Operating system | Windows 11 64-bit |
+| Browser | Opera GX 142.0.6098.52 (Early Access) |
+| Chromium version | 159.0.8154.59 |
+| Display resolution | 3440 × 1440 |
+| Browser/game window | Windowed, approximately 1920 × 1080 |
+| Input device | Keyboard + Mouse |
+| Public build | itch.io HTML5 build |
+| Source project version | Unity 2022.3.2f1 |
+
 
 ## 8. Entry criteria
 
