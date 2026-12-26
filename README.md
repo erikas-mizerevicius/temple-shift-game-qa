@@ -25,14 +25,18 @@ This repository documents a manual QA exercise against the publicly playable bui
 - Recording actual results and evidence.
 - Writing clear, reproducible defect reports.
 
+
+**Test status:** In progress — 6 of 18 test cases executed (6 passed, 0 failed, 12 not run).
+
 ## Repository structure
 
 - `test-plan/` — objective, scope, approach and test environment.
-- `test-cases/` — proposed manual test cases.
-- `test-execution/` — blank execution log to complete during testing.
+- `test-cases/` — manual test cases with recorded actual results and statuses.
+- `test-execution/` — test environment, execution summary and executed test list.
 - `bug-reports/` — defect-report template.
 - `evidence/` — screenshots and short recordings captured during actual testing.
-- `project-notes/` — implementation notes inferred from the supplied Unity project files; these are not test results.
+- `project-notes/` — implementation notes inferred from the supplied Unity project files.
+
 
 ## Important distinction
 
@@ -41,3 +45,4 @@ The implementation notes help identify features worth testing, but **the running
 ## How to play
 
 Open the [Temple Shift itch.io page](https://qitarogames.itch.io/temple-shift) and launch the game. Record the browser, operating system, resolution and date before testing.
+
