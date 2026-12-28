@@ -23,4 +23,14 @@ Screenshots are linked to the corresponding test cases to demonstrate the observ
 
 ## Videos
 
-Video evidence will be added here to demonstrate gameplay mechanics that are difficult to capture in screenshots.
+| Nightmare Mode & Lunge attack |
+|:---:|
+| **TS-010, TS-014** |
+| <img width="400" src="https://github.com/user-attachments/assets/199c5073-bcd5-4efa-8904-e11aa98a47a9" alt="Nightmare Mode" /> |
+
+| Level completion |
+|:---:|
+| **TS-006** | **TS-007, TS-008** |
+| <img width="400" src="https://github.com/user-attachments/assets/ddba756b-766a-4a0b-aa46-0deee1179ed5" alt="Nightmare Mode" /> |
+
+
