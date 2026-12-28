@@ -1,10 +1,26 @@
-
 # Test Evidence
-|Images:|
 
-<img width="484" height="342" alt="05-nightmare-mode" src="https://github.com/user-attachments/assets/c6d93171-3970-4fe4-bec6-4ef05d0173b4" />
-<img width="598" height="331" alt="04-level-completed" src="https://github.com/user-attachments/assets/17f7f970-5be2-431f-bebe-23b2d419a080" />
-<img width="240" height="109" alt="03-collectible-counter" src="https://github.com/user-attachments/assets/0bf9a532-924b-4af9-bf6f-516fbea8bf5a" />
-<img width="500" height="334" alt="02-gameplay" src="https://github.com/user-attachments/assets/c99137db-2add-42fe-aa23-7bee7c44feb5" />
-<img width="955" height="609" alt="01-main-menu" src="https://github.com/user-attachments/assets/08bf9f47-cdbe-48f6-ac37-92a6d50f306d" />
+This folder contains visual evidence collected during the manual testing of **Temple Shift**.
 
+Screenshots are linked to the corresponding test cases to demonstrate the observed game behaviour.
+
+## Screenshots
+
+| Main Menu | Gameplay |
+|:---:|:---:|
+| **TS-001, TS-002** | **TS-003, TS-005** |
+| <img width="400" src="https://github.com/user-attachments/assets/08bf9f47-cdbe-48f6-ac37-92a6d50f306d" alt="Main Menu" /> | <img width="400" src="https://github.com/user-attachments/assets/c99137db-2add-42fe-aa23-7bee7c44feb5" alt="Gameplay" /> |
+
+| Collectible Counter | Level Completed |
+|:---:|:---:|
+| **TS-006** | **TS-007, TS-008** |
+| <img width="400" src="https://github.com/user-attachments/assets/0bf9a532-924b-4af9-bf6f-516fbea8bf5a" alt="Collectible Counter" /> | <img width="400" src="https://github.com/user-attachments/assets/17f7f970-5be2-431f-bebe-23b2d419a080" alt="Level Completed" /> |
+
+| Nightmare Mode |
+|:---:|
+| **TS-010, TS-014** |
+| <img width="400" src="https://github.com/user-attachments/assets/c6d93171-3970-4fe4-bec6-4ef05d0173b4" alt="Nightmare Mode" /> |
+
+## Videos
+
+Video evidence will be added here to demonstrate gameplay mechanics that are difficult to capture in screenshots.
