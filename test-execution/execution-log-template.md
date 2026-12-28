@@ -17,10 +17,10 @@
 
 | Status | Count |
 |---|---:|
-| Passed | 6 |
+| Passed | 7 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Run | 12 |
+| Not Run | 11 |
 | **Total** | **18** |
 
 ## Executed Test Cases
