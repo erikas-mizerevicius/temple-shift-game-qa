@@ -4,7 +4,7 @@
 **Game:** [Temple Shift on itch.io](https://qitarogames.itch.io/temple-shift)  
 **Engine:** Unity  
 **Project source version:** Unity 2022.3.2f1 (from the supplied Unity project)  
-**Test status:** Not started — no test results or defects are claimed yet.
+**Test status:** In progress — 7 of 18 test cases executed (7 passed, 0 failed, 11 not run).
 
 ## Overview
 
