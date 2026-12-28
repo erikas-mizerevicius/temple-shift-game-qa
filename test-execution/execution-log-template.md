@@ -33,6 +33,7 @@
 | TS-004 | Move diagonally | PASS |
 | TS-005 | Collect a collectible | PASS |
 | TS-006 | Check collectible counter update | PASS |
+| TS-008 | Advance to the next level | PASS |
 
 ## Notes
 
