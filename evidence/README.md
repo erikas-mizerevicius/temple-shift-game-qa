@@ -23,14 +23,18 @@ Screenshots are linked to the corresponding test cases to demonstrate the observ
 
 ## Videos
 
-| Nightmare Mode & Lunge attack |
-|:---:|
-| **TS-010, TS-014** |
-| <img width="400" src="https://github.com/user-attachments/assets/199c5073-bcd5-4efa-8904-e11aa98a47a9" alt="Nightmare Mode" /> |
+The following videos demonstrate selected gameplay mechanics tested during the QA process.
 
-| Level completion |
-|:---:|
-| **TS-006** | **TS-007, TS-008** |
-| <img width="400" src="https://github.com/user-attachments/assets/ddba756b-766a-4a0b-aa46-0deee1179ed5" alt="Nightmare Mode" /> |
+### 1. Nightmare Mode & Monster Lunge Attack
+
+**Related test cases:** TS-010, TS-014, TS-015
+
+https://github.com/user-attachments/assets/199c5073-bcd5-4efa-8904-e11aa98a47a9
+
+### 2. Level Completion
+
+**Related test cases:** TS-007, TS-008
+
+https://github.com/user-attachments/assets/ddba756b-766a-4a0b-aa46-0deee1179ed5
 
 
